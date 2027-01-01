@@ -1,7 +1,8 @@
-// Curling Clash entry (Node 22, standard library only): game/ is a complete curling game as
-// plain static files a desktop browser loads offline (game/index.html, no library, no network
-// request) — top-down sheet and house, both teams' stones, sweeping with a brush trail, and
-// end / hammer / score on screen. This program hands it in: it copies game/ and screenshots/
+// Curling Clash entry (Node 22, standard library only): game/ is a complete 10-end curling championship as
+// plain static files a browser loads offline (game/index.html, no library, no network
+// request) — fixed-step friction/curl/collision physics, sweeping with stamina, a CPU that
+// simulates candidate shots at four difficulty levels, real hog-line and free-guard-zone
+// rules, hammer, and a full scoreboard on screen. This program hands it in: it copies game/ and screenshots/
 // from beside this file to /output and writes /output/dossier.json with the vendored make.fun
 // library (vendor/makefun-game.ts, copied unchanged from the kit).
 //

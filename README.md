@@ -1,10 +1,6 @@
 # curling-clash-makefun
 
-[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
-[![rank](https://make.fun/badge/best-curling-game-20261228-2125/she960210-oss/curling-clash-makefun/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
-[![reward](https://make.fun/badge/best-curling-game-20261228-2125/she960210-oss/curling-clash-makefun/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
-
-Curling Clash — a complete curling game in one static page: slingshot aiming with a power meter, adjustable curl that bends the stone as it slows, sweeping (hold the button or Space) that leaves a brush trail and carries the stone straighter, elastic takeout collisions, an AI opponent that draws to the button or plays takeouts, and real scoring over 2 ends with end, hammer and score on screen. No dependencies, no network requests, touch support.
+Curling Clash — Championship Edition: a complete 10-end curling match in one static page. Fixed-step physics with ice friction, turning stones whose curl grows as they slow (watch the handles rotate), elastic takeout collisions with spin transfer, and sweeping with stamina that carries the stone farther and straighter. The CPU plans each shot by simulating hundreds of candidate throws through the same physics and picking the best line — four levels from Rookie to Olympian, and it sweeps its own stones. Real rules: 8 stones per team per end, hammer alternates to the team that didn't score, blank ends keep hammer, hog-line removals, free-guard-zone fouls restore the guard, extra end if tied. Drag-back aiming shows a physics-true predicted path and stopping marker; shot calls (guard / draw / takeout), live stone telemetry, a full 10-end scoreboard, synthesized slide / clack / sweep audio, confetti, and touch-friendly mobile layout. No dependencies, no network requests.
 
 ## Run it
 
